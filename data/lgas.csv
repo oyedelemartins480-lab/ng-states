@@ -1,0 +1,775 @@
+state_code,state,lga
+AB,Abia,Aba North
+AB,Abia,Aba South
+AB,Abia,Arochukwu
+AB,Abia,Bende
+AB,Abia,Ikwuano
+AB,Abia,Isiala-Ngwa North
+AB,Abia,Isiala-Ngwa South
+AB,Abia,Isuikwato
+AB,Abia,Obingwa
+AB,Abia,Ohafia
+AB,Abia,Osisioma Ngwa
+AB,Abia,Ugwunagbo
+AB,Abia,Ukwa East
+AB,Abia,Ukwa West
+AB,Abia,Umuahia North
+AB,Abia,Umuahia South
+AB,Abia,Umunneochi
+AD,Adamawa,Demsa
+AD,Adamawa,Fufore
+AD,Adamawa,Ganye
+AD,Adamawa,Girei
+AD,Adamawa,Gombi
+AD,Adamawa,Guyuk
+AD,Adamawa,Hong
+AD,Adamawa,Jada
+AD,Adamawa,Lamurde
+AD,Adamawa,Madagali
+AD,Adamawa,Maiha
+AD,Adamawa,Mayo-Belwa
+AD,Adamawa,Michika
+AD,Adamawa,Mubi North
+AD,Adamawa,Mubi South
+AD,Adamawa,Numan
+AD,Adamawa,Shelleng
+AD,Adamawa,Song
+AD,Adamawa,Toungo
+AD,Adamawa,Yola North
+AD,Adamawa,Yola South
+AK,Akwa Ibom,Abak
+AK,Akwa Ibom,Eastern Obolo
+AK,Akwa Ibom,Eket
+AK,Akwa Ibom,Esit Eket
+AK,Akwa Ibom,Essien Udim
+AK,Akwa Ibom,Etim Ekpo
+AK,Akwa Ibom,Etinan
+AK,Akwa Ibom,Ibeno
+AK,Akwa Ibom,Ibesikpo Asutan
+AK,Akwa Ibom,Ibiono-Ibom
+AK,Akwa Ibom,Ika
+AK,Akwa Ibom,Ikono
+AK,Akwa Ibom,Ikot Abasi
+AK,Akwa Ibom,Ikot Ekpene
+AK,Akwa Ibom,Ini
+AK,Akwa Ibom,Itu
+AK,Akwa Ibom,Mbo
+AK,Akwa Ibom,Mkpat-Enin
+AK,Akwa Ibom,Nsit-Atai
+AK,Akwa Ibom,Nsit-Ibom
+AK,Akwa Ibom,Nsit-Ubium
+AK,Akwa Ibom,Obot Akara
+AK,Akwa Ibom,Okobo
+AK,Akwa Ibom,Onna
+AK,Akwa Ibom,Oron
+AK,Akwa Ibom,Oruk Anam
+AK,Akwa Ibom,Udung-Uko
+AK,Akwa Ibom,Ukanafun
+AK,Akwa Ibom,Uruan
+AK,Akwa Ibom,Urue-Offong/Oruko
+AK,Akwa Ibom,Uyo
+AN,Anambra,Aguata
+AN,Anambra,Anambra East
+AN,Anambra,Anambra West
+AN,Anambra,Anaocha
+AN,Anambra,Awka North
+AN,Anambra,Awka South
+AN,Anambra,Ayamelum
+AN,Anambra,Dunukofia
+AN,Anambra,Ekwusigo
+AN,Anambra,Idemili North
+AN,Anambra,Idemili South
+AN,Anambra,Ihiala
+AN,Anambra,Njikoka
+AN,Anambra,Nnewi North
+AN,Anambra,Nnewi South
+AN,Anambra,Ogbaru
+AN,Anambra,Onitsha North
+AN,Anambra,Onitsha South
+AN,Anambra,Orumba North
+AN,Anambra,Orumba South
+AN,Anambra,Oyi
+BA,Bauchi,Alkaleri
+BA,Bauchi,Bauchi
+BA,Bauchi,Bogoro
+BA,Bauchi,Dambam
+BA,Bauchi,Darazo
+BA,Bauchi,Dass
+BA,Bauchi,Gamawa
+BA,Bauchi,Ganjuwa
+BA,Bauchi,Giade
+BA,Bauchi,Itas/Gadau
+BA,Bauchi,Jama'are
+BA,Bauchi,Katagum
+BA,Bauchi,Kirfi
+BA,Bauchi,Misau
+BA,Bauchi,Ningi
+BA,Bauchi,Shira
+BA,Bauchi,Tafawa Balewa
+BA,Bauchi,Toro
+BA,Bauchi,Warji
+BA,Bauchi,Zaki
+BY,Bayelsa,Brass
+BY,Bayelsa,Ekeremor
+BY,Bayelsa,Kolokuma/Opokuma
+BY,Bayelsa,Nembe
+BY,Bayelsa,Ogbia
+BY,Bayelsa,Sagbama
+BY,Bayelsa,Southern Ijaw
+BY,Bayelsa,Yenagoa
+BE,Benue,Ado
+BE,Benue,Agatu
+BE,Benue,Apa
+BE,Benue,Buruku
+BE,Benue,Gboko
+BE,Benue,Guma
+BE,Benue,Gwer East
+BE,Benue,Gwer West
+BE,Benue,Katsina-Ala
+BE,Benue,Konshisha
+BE,Benue,Kwande
+BE,Benue,Logo
+BE,Benue,Makurdi
+BE,Benue,Obi
+BE,Benue,Ogbadibo
+BE,Benue,Ohimini
+BE,Benue,Oju
+BE,Benue,Okpokwu
+BE,Benue,Otukpo
+BE,Benue,Tarka
+BE,Benue,Ukum
+BE,Benue,Ushongo
+BE,Benue,Vandeikya
+BO,Borno,Abadam
+BO,Borno,Askira/Uba
+BO,Borno,Bama
+BO,Borno,Bayo
+BO,Borno,Biu
+BO,Borno,Chibok
+BO,Borno,Damboa
+BO,Borno,Dikwa
+BO,Borno,Gubio
+BO,Borno,Guzamala
+BO,Borno,Gwoza
+BO,Borno,Hawul
+BO,Borno,Jere
+BO,Borno,Kaga
+BO,Borno,Kala/Balge
+BO,Borno,Konduga
+BO,Borno,Kukawa
+BO,Borno,Kwaya Kusar
+BO,Borno,Mafa
+BO,Borno,Magumeri
+BO,Borno,Maiduguri
+BO,Borno,Marte
+BO,Borno,Mobbar
+BO,Borno,Monguno
+BO,Borno,Ngala
+BO,Borno,Nganzai
+BO,Borno,Shani
+CR,Cross River,Abi
+CR,Cross River,Akamkpa
+CR,Cross River,Akpabuyo
+CR,Cross River,Bakassi
+CR,Cross River,Bekwarra
+CR,Cross River,Biase
+CR,Cross River,Boki
+CR,Cross River,Calabar Municipal
+CR,Cross River,Calabar South
+CR,Cross River,Etung
+CR,Cross River,Ikom
+CR,Cross River,Obanliku
+CR,Cross River,Obubra
+CR,Cross River,Obudu
+CR,Cross River,Odukpani
+CR,Cross River,Ogoja
+CR,Cross River,Yakurr
+CR,Cross River,Yala
+DE,Delta,Aniocha North
+DE,Delta,Aniocha South
+DE,Delta,Bomadi
+DE,Delta,Burutu
+DE,Delta,Ethiope East
+DE,Delta,Ethiope West
+DE,Delta,Ika North East
+DE,Delta,Ika South
+DE,Delta,Isoko North
+DE,Delta,Isoko South
+DE,Delta,Ndokwa East
+DE,Delta,Ndokwa West
+DE,Delta,Okpe
+DE,Delta,Oshimili North
+DE,Delta,Oshimili South
+DE,Delta,Patani
+DE,Delta,Sapele
+DE,Delta,Udu
+DE,Delta,Ughelli North
+DE,Delta,Ughelli South
+DE,Delta,Ukwuani
+DE,Delta,Uvwie
+DE,Delta,Warri North
+DE,Delta,Warri South
+DE,Delta,Warri South West
+EB,Ebonyi,Abakaliki
+EB,Ebonyi,Afikpo North
+EB,Ebonyi,Afikpo South
+EB,Ebonyi,Ebonyi
+EB,Ebonyi,Ezza North
+EB,Ebonyi,Ezza South
+EB,Ebonyi,Ikwo
+EB,Ebonyi,Ishielu
+EB,Ebonyi,Ivo
+EB,Ebonyi,Izzi
+EB,Ebonyi,Ohaozara
+EB,Ebonyi,Ohaukwu
+EB,Ebonyi,Onicha
+ED,Edo,Akoko-Edo
+ED,Edo,Egor
+ED,Edo,Esan Central
+ED,Edo,Esan North-East
+ED,Edo,Esan South-East
+ED,Edo,Esan West
+ED,Edo,Etsako Central
+ED,Edo,Etsako East
+ED,Edo,Etsako West
+ED,Edo,Igueben
+ED,Edo,Ikpoba Okha
+ED,Edo,Oredo
+ED,Edo,Orhionmwon
+ED,Edo,Ovia North-East
+ED,Edo,Ovia South-West
+ED,Edo,Owan East
+ED,Edo,Owan West
+ED,Edo,Uhunmwonde
+EK,Ekiti,Ado-Ekiti
+EK,Ekiti,Efon
+EK,Ekiti,Ekiti East
+EK,Ekiti,Ekiti South-West
+EK,Ekiti,Ekiti West
+EK,Ekiti,Emure
+EK,Ekiti,Gbonyin
+EK,Ekiti,Ido-Osi
+EK,Ekiti,Ijero
+EK,Ekiti,Ikere
+EK,Ekiti,Ikole
+EK,Ekiti,Ilejemeje
+EK,Ekiti,Irepodun/Ifelodun
+EK,Ekiti,Ise/Orun
+EK,Ekiti,Moba
+EK,Ekiti,Oye
+EN,Enugu,Aninri
+EN,Enugu,Awgu
+EN,Enugu,Enugu East
+EN,Enugu,Enugu North
+EN,Enugu,Enugu South
+EN,Enugu,Ezeagu
+EN,Enugu,Igbo Etiti
+EN,Enugu,Igbo Eze North
+EN,Enugu,Igbo Eze South
+EN,Enugu,Isi Uzo
+EN,Enugu,Nkanu East
+EN,Enugu,Nkanu West
+EN,Enugu,Nsukka
+EN,Enugu,Oji River
+EN,Enugu,Udenu
+EN,Enugu,Udi
+EN,Enugu,Uzo-Uwani
+FC,Federal Capital Territory,Abaji
+FC,Federal Capital Territory,Abuja Municipal
+FC,Federal Capital Territory,Bwari
+FC,Federal Capital Territory,Gwagwalada
+FC,Federal Capital Territory,Kuje
+FC,Federal Capital Territory,Kwali
+GO,Gombe,Akko
+GO,Gombe,Balanga
+GO,Gombe,Billiri
+GO,Gombe,Dukku
+GO,Gombe,Funakaye
+GO,Gombe,Gombe
+GO,Gombe,Kaltungo
+GO,Gombe,Kwami
+GO,Gombe,Nafada
+GO,Gombe,Shongom
+GO,Gombe,Yamaltu/Deba
+IM,Imo,Aboh Mbaise
+IM,Imo,Ahiazu Mbaise
+IM,Imo,Ehime Mbano
+IM,Imo,Ezinihitte
+IM,Imo,Ideato North
+IM,Imo,Ideato South
+IM,Imo,Ihitte/Uboma
+IM,Imo,Ikeduru
+IM,Imo,Isiala Mbano
+IM,Imo,Isu
+IM,Imo,Mbaitoli
+IM,Imo,Ngor Okpala
+IM,Imo,Njaba
+IM,Imo,Nkwerre
+IM,Imo,Nwangele
+IM,Imo,Obowo
+IM,Imo,Oguta
+IM,Imo,Ohaji/Egbema
+IM,Imo,Okigwe
+IM,Imo,Onuimo
+IM,Imo,Orlu
+IM,Imo,Orsu
+IM,Imo,Oru East
+IM,Imo,Oru West
+IM,Imo,Owerri Municipal
+IM,Imo,Owerri North
+IM,Imo,Owerri West
+JI,Jigawa,Auyo
+JI,Jigawa,Babura
+JI,Jigawa,Biriniwa
+JI,Jigawa,Birni Kudu
+JI,Jigawa,Buji
+JI,Jigawa,Dutse
+JI,Jigawa,Gagarawa
+JI,Jigawa,Garki
+JI,Jigawa,Gumel
+JI,Jigawa,Guri
+JI,Jigawa,Gwaram
+JI,Jigawa,Gwiwa
+JI,Jigawa,Hadejia
+JI,Jigawa,Jahun
+JI,Jigawa,Kafin Hausa
+JI,Jigawa,Kaugama
+JI,Jigawa,Kazaure
+JI,Jigawa,Kiri Kasamma
+JI,Jigawa,Kiyawa
+JI,Jigawa,Maigatari
+JI,Jigawa,Malam Madori
+JI,Jigawa,Miga
+JI,Jigawa,Ringim
+JI,Jigawa,Roni
+JI,Jigawa,Sule-Tankarkar
+JI,Jigawa,Taura
+JI,Jigawa,Yankwashi
+KD,Kaduna,Birnin Gwari
+KD,Kaduna,Chikun
+KD,Kaduna,Giwa
+KD,Kaduna,Igabi
+KD,Kaduna,Ikara
+KD,Kaduna,Jaba
+KD,Kaduna,Jema'a
+KD,Kaduna,Kachia
+KD,Kaduna,Kaduna North
+KD,Kaduna,Kaduna South
+KD,Kaduna,Kagarko
+KD,Kaduna,Kajuru
+KD,Kaduna,Kaura
+KD,Kaduna,Kauru
+KD,Kaduna,Kubau
+KD,Kaduna,Kudan
+KD,Kaduna,Lere
+KD,Kaduna,Makarfi
+KD,Kaduna,Sabon Gari
+KD,Kaduna,Sanga
+KD,Kaduna,Soba
+KD,Kaduna,Zangon Kataf
+KD,Kaduna,Zaria
+KN,Kano,Ajingi
+KN,Kano,Albasu
+KN,Kano,Bagwai
+KN,Kano,Bebeji
+KN,Kano,Bichi
+KN,Kano,Bunkure
+KN,Kano,Dala
+KN,Kano,Dambatta
+KN,Kano,Dawakin Kudu
+KN,Kano,Dawakin Tofa
+KN,Kano,Doguwa
+KN,Kano,Fagge
+KN,Kano,Gabasawa
+KN,Kano,Garko
+KN,Kano,Garum Mallam
+KN,Kano,Gaya
+KN,Kano,Gezawa
+KN,Kano,Gwale
+KN,Kano,Gwarzo
+KN,Kano,Kabo
+KN,Kano,Kano Municipal
+KN,Kano,Karaye
+KN,Kano,Kibiya
+KN,Kano,Kiru
+KN,Kano,Kumbotso
+KN,Kano,Kunchi
+KN,Kano,Kura
+KN,Kano,Madobi
+KN,Kano,Makoda
+KN,Kano,Minjibir
+KN,Kano,Nasarawa
+KN,Kano,Rano
+KN,Kano,Rimin Gado
+KN,Kano,Rogo
+KN,Kano,Shanono
+KN,Kano,Sumaila
+KN,Kano,Takai
+KN,Kano,Tarauni
+KN,Kano,Tofa
+KN,Kano,Tsanyawa
+KN,Kano,Tudun Wada
+KN,Kano,Ungogo
+KN,Kano,Warawa
+KN,Kano,Wudil
+KT,Katsina,Bakori
+KT,Katsina,Batagarawa
+KT,Katsina,Batsari
+KT,Katsina,Baure
+KT,Katsina,Bindawa
+KT,Katsina,Charanchi
+KT,Katsina,Dan Musa
+KT,Katsina,Dandume
+KT,Katsina,Danja
+KT,Katsina,Daura
+KT,Katsina,Dutsi
+KT,Katsina,Dutsin-Ma
+KT,Katsina,Faskari
+KT,Katsina,Funtua
+KT,Katsina,Ingawa
+KT,Katsina,Jibia
+KT,Katsina,Kafur
+KT,Katsina,Kaita
+KT,Katsina,Kankara
+KT,Katsina,Kankia
+KT,Katsina,Katsina
+KT,Katsina,Kurfi
+KT,Katsina,Kusada
+KT,Katsina,Mai'Adua
+KT,Katsina,Malumfashi
+KT,Katsina,Mani
+KT,Katsina,Mashi
+KT,Katsina,Matazuu
+KT,Katsina,Musawa
+KT,Katsina,Rimi
+KT,Katsina,Sabuwa
+KT,Katsina,Safana
+KT,Katsina,Sandamu
+KT,Katsina,Zango
+KE,Kebbi,Aleiro
+KE,Kebbi,Arewa Dandi
+KE,Kebbi,Argungu
+KE,Kebbi,Augie
+KE,Kebbi,Bagudo
+KE,Kebbi,Birnin Kebbi
+KE,Kebbi,Bunza
+KE,Kebbi,Dandi
+KE,Kebbi,Fakai
+KE,Kebbi,Gwandu
+KE,Kebbi,Jega
+KE,Kebbi,Kalgo
+KE,Kebbi,Koko/Besse
+KE,Kebbi,Maiyama
+KE,Kebbi,Ngaski
+KE,Kebbi,Sakaba
+KE,Kebbi,Shanga
+KE,Kebbi,Suru
+KE,Kebbi,Wasagu/Danko
+KE,Kebbi,Yauri
+KE,Kebbi,Zuru
+KO,Kogi,Adavi
+KO,Kogi,Ajaokuta
+KO,Kogi,Ankpa
+KO,Kogi,Bassa
+KO,Kogi,Dekina
+KO,Kogi,Ibaji
+KO,Kogi,Idah
+KO,Kogi,Igalamela Odolu
+KO,Kogi,Ijumu
+KO,Kogi,Kabba/Bunu
+KO,Kogi,Kogi
+KO,Kogi,Lokoja
+KO,Kogi,Mopa Muro
+KO,Kogi,Ofu
+KO,Kogi,Ogori/Magongo
+KO,Kogi,Okehi
+KO,Kogi,Okene
+KO,Kogi,Olamaboro
+KO,Kogi,Omala
+KO,Kogi,Yagba East
+KO,Kogi,Yagba West
+KW,Kwara,Asa
+KW,Kwara,Baruten
+KW,Kwara,Edu
+KW,Kwara,Ekiti
+KW,Kwara,Ifelodun
+KW,Kwara,Ilorin East
+KW,Kwara,Ilorin South
+KW,Kwara,Ilorin West
+KW,Kwara,Irepodun
+KW,Kwara,Isin
+KW,Kwara,Kaiama
+KW,Kwara,Moro
+KW,Kwara,Offa
+KW,Kwara,Oke Ero
+KW,Kwara,Oyun
+KW,Kwara,Pategi
+LA,Lagos,Agege
+LA,Lagos,Ajeromi-Ifelodun
+LA,Lagos,Alimosho
+LA,Lagos,Amuwo-Odofin
+LA,Lagos,Apapa
+LA,Lagos,Badagry
+LA,Lagos,Epe
+LA,Lagos,Eti-Osa
+LA,Lagos,Ibeju-Lekki
+LA,Lagos,Ifako-Ijaye
+LA,Lagos,Ikeja
+LA,Lagos,Ikorodu
+LA,Lagos,Kosofe
+LA,Lagos,Lagos Island
+LA,Lagos,Lagos Mainland
+LA,Lagos,Mushin
+LA,Lagos,Ojo
+LA,Lagos,Oshodi-Isolo
+LA,Lagos,Shomolu
+LA,Lagos,Surulere
+NA,Nasarawa,Akwanga
+NA,Nasarawa,Awe
+NA,Nasarawa,Doma
+NA,Nasarawa,Karu
+NA,Nasarawa,Keana
+NA,Nasarawa,Keffi
+NA,Nasarawa,Kokona
+NA,Nasarawa,Lafia
+NA,Nasarawa,Nasarawa
+NA,Nasarawa,Nasarawa Egon
+NA,Nasarawa,Obi
+NA,Nasarawa,Toto
+NA,Nasarawa,Wamba
+NI,Niger,Agaie
+NI,Niger,Agwara
+NI,Niger,Bida
+NI,Niger,Borgu
+NI,Niger,Bosso
+NI,Niger,Chanchaga
+NI,Niger,Edati
+NI,Niger,Gbako
+NI,Niger,Gurara
+NI,Niger,Katcha
+NI,Niger,Kontagora
+NI,Niger,Lapai
+NI,Niger,Lavun
+NI,Niger,Magama
+NI,Niger,Mariga
+NI,Niger,Mashegu
+NI,Niger,Mokwa
+NI,Niger,Munya
+NI,Niger,Paikoro
+NI,Niger,Rafi
+NI,Niger,Rijau
+NI,Niger,Shiroro
+NI,Niger,Suleja
+NI,Niger,Tafa
+NI,Niger,Wushishi
+OG,Ogun,Abeokuta North
+OG,Ogun,Abeokuta South
+OG,Ogun,Ado-Odo/Ota
+OG,Ogun,Ewekoro
+OG,Ogun,Ifo
+OG,Ogun,Ijebu East
+OG,Ogun,Ijebu North
+OG,Ogun,Ijebu North East
+OG,Ogun,Ijebu Ode
+OG,Ogun,Ikenne
+OG,Ogun,Imeko Afon
+OG,Ogun,Ipokia
+OG,Ogun,Obafemi Owode
+OG,Ogun,Odeda
+OG,Ogun,Odogbolu
+OG,Ogun,Ogun Waterside
+OG,Ogun,Remo North
+OG,Ogun,Sagamu
+OG,Ogun,Yewa North
+OG,Ogun,Yewa South
+ON,Ondo,Akoko North East
+ON,Ondo,Akoko North West
+ON,Ondo,Akoko South East
+ON,Ondo,Akoko South West
+ON,Ondo,Akure North
+ON,Ondo,Akure South
+ON,Ondo,Ese-Odo
+ON,Ondo,Idanre
+ON,Ondo,Ifedore
+ON,Ondo,Ilaje
+ON,Ondo,Ile-Oluji/Okeigbo
+ON,Ondo,Irele
+ON,Ondo,Odigbo
+ON,Ondo,Okitipupa
+ON,Ondo,Ondo East
+ON,Ondo,Ondo West
+ON,Ondo,Ose
+ON,Ondo,Owo
+OS,Osun,Aiyedade
+OS,Osun,Aiyedire
+OS,Osun,Atakunmosa East
+OS,Osun,Atakunmosa West
+OS,Osun,Boluwaduro
+OS,Osun,Boripe
+OS,Osun,Ede North
+OS,Osun,Ede South
+OS,Osun,Egbedore
+OS,Osun,Ejigbo
+OS,Osun,Ife Central
+OS,Osun,Ife East
+OS,Osun,Ife North
+OS,Osun,Ife South
+OS,Osun,Ifedayo
+OS,Osun,Ifelodun
+OS,Osun,Ila
+OS,Osun,Ilesa East
+OS,Osun,Ilesa West
+OS,Osun,Irepodun
+OS,Osun,Irewole
+OS,Osun,Isokan
+OS,Osun,Iwo
+OS,Osun,Obokun
+OS,Osun,Odo Otin
+OS,Osun,Ola Oluwa
+OS,Osun,Olorunda
+OS,Osun,Oriade
+OS,Osun,Orolu
+OS,Osun,Osogbo
+OY,Oyo,Afijio
+OY,Oyo,Akinyele
+OY,Oyo,Atiba
+OY,Oyo,Atisbo
+OY,Oyo,Egbeda
+OY,Oyo,Ibadan North
+OY,Oyo,Ibadan North-East
+OY,Oyo,Ibadan North-West
+OY,Oyo,Ibadan South-East
+OY,Oyo,Ibadan South-West
+OY,Oyo,Ibarapa Central
+OY,Oyo,Ibarapa East
+OY,Oyo,Ibarapa North
+OY,Oyo,Ido
+OY,Oyo,Irepo
+OY,Oyo,Iseyin
+OY,Oyo,Itesiwaju
+OY,Oyo,Iwajowa
+OY,Oyo,Kajola
+OY,Oyo,Lagelu
+OY,Oyo,Ogbomosho North
+OY,Oyo,Ogbomosho South
+OY,Oyo,Ogo Oluwa
+OY,Oyo,Olorunsogo
+OY,Oyo,Oluyole
+OY,Oyo,Ona Ara
+OY,Oyo,Orelope
+OY,Oyo,Ori Ire
+OY,Oyo,Oyo East
+OY,Oyo,Oyo West
+OY,Oyo,Saki East
+OY,Oyo,Saki West
+OY,Oyo,Surulere
+PL,Plateau,Barkin Ladi
+PL,Plateau,Bassa
+PL,Plateau,Bokkos
+PL,Plateau,Jos East
+PL,Plateau,Jos North
+PL,Plateau,Jos South
+PL,Plateau,Kanam
+PL,Plateau,Kanke
+PL,Plateau,Langtang North
+PL,Plateau,Langtang South
+PL,Plateau,Mangu
+PL,Plateau,Mikang
+PL,Plateau,Pankshin
+PL,Plateau,Qua'an Pan
+PL,Plateau,Riyom
+PL,Plateau,Shendam
+PL,Plateau,Wase
+RI,Rivers,Abua/Odual
+RI,Rivers,Ahoada East
+RI,Rivers,Ahoada West
+RI,Rivers,Akuku-Toru
+RI,Rivers,Andoni
+RI,Rivers,Asari-Toru
+RI,Rivers,Bonny
+RI,Rivers,Degema
+RI,Rivers,Eleme
+RI,Rivers,Emuoha
+RI,Rivers,Etche
+RI,Rivers,Gokana
+RI,Rivers,Ikwerre
+RI,Rivers,Khana
+RI,Rivers,Obio/Akpor
+RI,Rivers,Ogba/Egbema/Ndoni
+RI,Rivers,Ogu/Bolo
+RI,Rivers,Okrika
+RI,Rivers,Omuma
+RI,Rivers,Opobo/Nkoro
+RI,Rivers,Oyigbo
+RI,Rivers,Port Harcourt
+RI,Rivers,Tai
+SO,Sokoto,Binji
+SO,Sokoto,Bodinga
+SO,Sokoto,Dange Shuni
+SO,Sokoto,Gada
+SO,Sokoto,Goronyo
+SO,Sokoto,Gudu
+SO,Sokoto,Gwadabawa
+SO,Sokoto,Illela
+SO,Sokoto,Isa
+SO,Sokoto,Kebbe
+SO,Sokoto,Kware
+SO,Sokoto,Rabah
+SO,Sokoto,Sabon Birni
+SO,Sokoto,Shagari
+SO,Sokoto,Silame
+SO,Sokoto,Sokoto North
+SO,Sokoto,Sokoto South
+SO,Sokoto,Tambuwal
+SO,Sokoto,Tangaza
+SO,Sokoto,Tureta
+SO,Sokoto,Wamako
+SO,Sokoto,Wurno
+SO,Sokoto,Yabo
+TA,Taraba,Ardo Kola
+TA,Taraba,Bali
+TA,Taraba,Donga
+TA,Taraba,Gashaka
+TA,Taraba,Gassol
+TA,Taraba,Ibi
+TA,Taraba,Jalingo
+TA,Taraba,Karim Lamido
+TA,Taraba,Kurmi
+TA,Taraba,Lau
+TA,Taraba,Sardauna
+TA,Taraba,Takum
+TA,Taraba,Ussa
+TA,Taraba,Wukari
+TA,Taraba,Yorro
+TA,Taraba,Zing
+YO,Yobe,Bade
+YO,Yobe,Bursari
+YO,Yobe,Damaturu
+YO,Yobe,Fika
+YO,Yobe,Fune
+YO,Yobe,Geidam
+YO,Yobe,Gujba
+YO,Yobe,Gulani
+YO,Yobe,Jakusko
+YO,Yobe,Karasuwa
+YO,Yobe,Machina
+YO,Yobe,Nangere
+YO,Yobe,Nguru
+YO,Yobe,Potiskum
+YO,Yobe,Tarmuwa
+YO,Yobe,Yunusari
+YO,Yobe,Yusufari
+ZA,Zamfara,Anka
+ZA,Zamfara,Bakura
+ZA,Zamfara,Birnin Magaji
+ZA,Zamfara,Bukkuyum
+ZA,Zamfara,Bungudu
+ZA,Zamfara,Gummi
+ZA,Zamfara,Gusau
+ZA,Zamfara,Kaura Namoda
+ZA,Zamfara,Maradun
+ZA,Zamfara,Maru
+ZA,Zamfara,Shinkafi
+ZA,Zamfara,Talata Mafara
+ZA,Zamfara,Tsafe
+ZA,Zamfara,Zurmi

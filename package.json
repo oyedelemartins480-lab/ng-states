@@ -1,0 +1,12 @@
+{
+  "name": "ng-states",
+  "version": "0.1.0",
+  "description": "All 36 states, the FCT and 774 LGAs as clean, tested data",
+  "type": "module",
+  "exports": { ".": "./index.js", "./states.json": "./data/states.json" },
+  "files": ["index.js", "data"],
+  "scripts": { "test": "node --test", "export": "node scripts/export.mjs" },
+  "license": "MIT",
+  "author": "Martins Oyedele",
+  "repository": "github:oyedelemartins480-lab/ng-states"
+}
